@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Velocity Prime - Open World</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="tailwind.config.js"></script>
+    <link href="style.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&amp;family=JetBrains+Mono:wght@700&amp;family=Sora:wght@400;600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        body {
+            background-image: 
+                linear-gradient(to right, rgba(0, 219, 233, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(0, 219, 233, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden min-h-screen">
+<!-- Header / TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-safe-margin h-touch-target-min bg-surface/60 backdrop-blur-md border-b border-outline-variant/30 shadow-[0_0_20px_rgba(0,219,233,0.15)]">
+    <div class="font-headline-lg-mobile text-headline-lg-mobile italic font-black text-primary-container">
+        VELOCITY PRIME
+    </div>
+    <div class="flex gap-gutter">
+        <span class="material-symbols-outlined text-primary-container hover:text-primary transition-colors active:scale-95 transition-transform cursor-pointer">settings</span>
+        <span class="material-symbols-outlined text-primary-container hover:text-primary transition-colors active:scale-95 transition-transform cursor-pointer">signal_cellular_alt</span>
+        <span class="material-symbols-outlined text-primary-container hover:text-primary transition-colors active:scale-95 transition-transform cursor-pointer">battery_charging_full</span>
+    </div>
+</header>
+<!-- Main Content -->
+<main class="pt-24 pb-32 px-safe-margin max-w-7xl mx-auto space-y-stack-lg">
+    <!-- Hero Section -->
+    <section class="relative w-full h-[614px] rounded-xl overflow-hidden border border-outline-variant/30 shadow-[0_0_30px_rgba(0,219,233,0.1)]">
+        <div class="absolute inset-0 bg-cover bg-center" data-alt="A breathtaking hyper-realistic wide shot of a vast mountain valley in a high-octane racing simulator." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCrl4kc6cxDii7ZmA0BBv_L14i983kIj4rQaU6CK9UMn9k__mkbzBrEAu2g-JaDkNB7jaeqBg_A3J66ULz3XiwvGyiLnhamxOi_9x-94gOW---vbxak46TuEcqNhDMmYjP4zZO_nxmACZUNeB0k8GPKCjwAk91KlGxYEor__eoFe02xd04kpzBdMug_g9tct62bo-shtLrJz-aoIga2O97AU7yC9C7-QgXvWVgZZMWC1V5yPe_QM8hTfltnrpqOAcr_DnK01J60w4NL')"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-background via-background/40 to-transparent"></div>
+        <div class="absolute bottom-stack-lg left-stack-lg right-stack-lg">
+            <h1 class="font-headline-xl text-headline-xl text-primary-container uppercase tracking-tight mb-stack-sm">
+                The World
+            </h1>
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Explore an open-world mountain valley engineered for maximum velocity. Experience dynamic weather, seamless day-night cycles, and diverse driving environments.
+            </p>
+        </div>
+    </section>
+    <!-- Technical Readout / Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+        <div class="bg-surface/60 backdrop-blur-sm border border-outline-variant/50 p-stack-md rounded-lg relative overflow-hidden group">
+            <div class="absolute top-0 left-0 w-full h-1 bg-primary-container scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant mb-2">WORLD SIZE</div>
+            <div class="font-stat-value text-stat-value text-primary">120 KM²</div>
+        </div>
+        <div class="bg-surface/60 backdrop-blur-sm border border-outline-variant/50 p-stack-md rounded-lg relative overflow-hidden group">
+            <div class="absolute top-0 left-0 w-full h-1 bg-primary-container scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant mb-2">WEATHER SYSTEMS</div>
+            <div class="font-stat-value text-stat-value text-primary">DYNAMIC VOLUMETRIC</div>
+        </div>
+        <div class="bg-surface/60 backdrop-blur-sm border border-outline-variant/50 p-stack-md rounded-lg relative overflow-hidden group">
+            <div class="absolute top-0 left-0 w-full h-1 bg-primary-container scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant mb-2">ROAD NETWORK</div>
+            <div class="font-stat-value text-stat-value text-primary">450+ KM</div>
+        </div>
+        <div class="bg-surface/60 backdrop-blur-sm border border-outline-variant/50 p-stack-md rounded-lg relative overflow-hidden group">
+            <div class="absolute top-0 left-0 w-full h-1 bg-primary-container scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant mb-2">LIGHTING ENGINE</div>
+            <div class="font-stat-value text-stat-value text-primary">RAY-TRACED GI</div>
+        </div>
+    </section>
+    <!-- Regions Bento Grid -->
+    <section class="space-y-stack-md">
+        <h2 class="font-headline-lg text-headline-lg text-secondary mb-stack-md flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary-container">explore</span>
+            REGIONS
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter h-auto md:h-[600px]">
+            <div class="md:col-span-2 md:row-span-2 relative rounded-xl overflow-hidden border border-outline-variant/30 group">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Snow Mountains" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBRCDB1hM7V6ZNMl9eo7pNrGcQjdKU-1irHwriHTTDK2UIcfwMSq_8kHGIx_oicXB3lZj3h5mQIHFoL0ofQWoi3IiaHYJ8Rw0n3MeuzBh9OlnNJnVY1JcryF2ls-XkeZkEbGT560Qv5N-wRHSzsQTjGKUxFHcfIWkAFR3IoePdyknRQ6a4SLNK_N-yJlG46PR_WsFyHvd9iM2D2LYRxcTosAmYm-yfvyX0LuffL7_KjJjwqOjgizSMHryysgLi4LbH8lJurVECt59oX')"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/20 to-transparent"></div>
+                <div class="absolute bottom-stack-md left-stack-md">
+                    <h3 class="font-headline-lg text-headline-lg text-primary-container">SNOW MOUNTAINS</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-md">Treacherous icy roads requiring precise throttle control and high-grip tire setups. Watch for dynamic avalanches.</p>
+                </div>
+            </div>
+            <div class="md:col-span-1 md:row-span-1 relative rounded-xl overflow-hidden border border-outline-variant/30 group">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Green Forests" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBZ78eDzEkCiWIYkDQZit6x8Nu_3PtdYewVPVWsGCY-gNaFKVtjg9Kub-THROjZuGzyP26H0pfcHkJCs6F-gFwdxdpMuhYpvHag8YjPQlAKi5zpAPbkEvTkX4Fu_uI7P15T4tWXpvavZO-sODV2dUnIvO4y3jJATPGK2_yUhrOERHM9lSuLe-c8kx3akvA0BkUyMI4GpkkhTHV3U6ICRsC8O4CDA2lO8uxXH95-vsXwD4GN8TAa3fpew35rY3E7vYznczIgdfuln8B5')"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent"></div>
+                <div class="absolute bottom-stack-sm left-stack-sm">
+                    <h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary-container">GREEN FORESTS</h3>
+                    <p class="font-label-caps text-label-caps text-on-surface-variant mt-1">LOW VISIBILITY // HIGH SPEED</p>
+                </div>
+            </div>
+            <div class="md:col-span-1 md:row-span-1 relative rounded-xl overflow-hidden border border-outline-variant/30 group">
+                <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Long Highways" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCuesayf0X1p8WFLkMCNPzifjE0blYtIeJd6V4LMrurkzpmrP7ed8RJFTQmuHq94hO6b4fdVhzFvdRZrF-S-BT57s0O9j8nAdtzysZRrO5NfNWRVTAjFgDIzFpHJRcjnFhy8Uc4Rp2e05yy1OaxeDfAHsvDlTEBvQH5D5QK4c5_aYKvBKv1F-ZPG_sLP04dkxroX2gGqG2LXdohfOJcmJJbcZH7eXTFBZjJ88DEnUzwugdrNb__LIJxbogDC1DYHn_N9iHmzeSj8zl6')"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-background/90 to-transparent"></div>
+                <div class="absolute bottom-stack-sm left-stack-sm">
+                    <h3 class="font-headline-lg-mobile text-headline-lg-mobile text-primary-container">LONG HIGHWAYS</h3>
+                    <p class="font-label-caps text-label-caps text-on-surface-variant mt-1">TOP SPEED TESTING ZONES</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-safe-margin pb-2 bg-surface/60 backdrop-blur-lg border-t border-outline-variant/30 shadow-[0_-4px_24px_rgba(0,0,0,0.5)] rounded-t-xl h-[80px]">
+    <a href="garage.html" class="flex flex-col items-center justify-center text-on-surface-variant/70 pt-2 hover:text-primary-fixed-dim active:scale-90 transition-all duration-150 gap-1 w-16">
+        <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 0;">directions_car</span>
+        <span class="font-label-caps text-[10px]">Garage</span>
+    </a>
+    <a href="index.html" class="flex flex-col items-center justify-center text-on-surface-variant/70 pt-2 hover:text-primary-fixed-dim active:scale-90 transition-all duration-150 gap-1 w-16">
+        <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 0;">speed</span>
+        <span class="font-label-caps text-[10px]">Race</span>
+    </a>
+    <a href="map.html" class="flex flex-col items-center justify-center text-primary-container border-t-2 border-primary-container pt-2 shadow-[0_-10px_15px_-3px_rgba(0,219,233,0.3)] active:scale-90 transition-all duration-150 gap-1 w-16">
+        <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">explore</span>
+        <span class="font-label-caps text-[10px]">Map</span>
+    </a>
+    <a href="leaderboard.html" class="flex flex-col items-center justify-center text-on-surface-variant/70 pt-2 hover:text-primary-fixed-dim active:scale-90 transition-all duration-150 gap-1 w-16">
+        <span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 0;">groups</span>
+        <span class="font-label-caps text-[10px]">Social</span>
+    </a>
+</nav>
+</body>
+</html>
